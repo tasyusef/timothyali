@@ -3046,3 +3046,10 @@ Seeing it, Timothy asked for “slightly darker”. Five candidates were rendere
 - **Change:** the First Ledger study's last line reads "By November 2026, First Ledger had passed $1.5B in volume, 30M transactions, and 275K users." (was mid-2026: $1.2B, 165K peak users, 2M+ wallets). The hosted résumé carries the same figures and no longer says he designed xrp.cafe's interface. The site's xrp.cafe study never claimed it.
 - **Assistant's choices:** "November 2026" as the figures' date; the older wallet and audience counts dropped rather than shown under the new date. The figures stay the platform's scale, never his outcome (0118).
 - **Status:** pushed on 2026-11-05 on his "yeah push".
+
+## 0261: the hosted résumé wears the Toolbox logo; Sonde, Gryphon and Pocketwatch under Projects (2026-12-07)
+
+- **Timothy's direction:** "first lets add my logo. the same one used for toolbox to it. then commit and push", after reviewing the résumé built on 5 Nov (not yet pushed).
+- **Change:** the yellow square beside the name is now the pixel T from the Toolbox app icon, on a yellow tile with rounded corners like the icon. Sonde moves from Experience to Projects, Gryphon and Pocketwatch join Projects (from the 5 Nov build, which this push also publishes). Still one page.
+- **Assistant's choices (proposed, awaiting his review):** the glyph is read from the site's `static/favicon.svg` (the same T on a 32 grid) and drawn as one vector path; 44pt, top aligned with the name. Every track gets it, since they share the header.
+- **Status:** pushed on 2026-12-07 on his "commit and push".
