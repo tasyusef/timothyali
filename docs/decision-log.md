@@ -3053,3 +3053,11 @@ Seeing it, Timothy asked for “slightly darker”. Five candidates were rendere
 - **Change:** the yellow square beside the name is now the pixel T from the Toolbox app icon, on a yellow tile with rounded corners like the icon. Sonde moves from Experience to Projects, Gryphon and Pocketwatch join Projects (from the 5 Nov build, which this push also publishes). Still one page.
 - **Assistant's choices (proposed, awaiting his review):** the glyph is read from the site's `static/favicon.svg` (the same T on a 32 grid) and drawn as one vector path; 44pt, top aligned with the name. Every track gets it, since they share the header.
 - **Status:** pushed on 2026-12-07 on his "commit and push".
+- **Superseded in part by 0262** (square tile, full header height).
+
+## 0262: the résumé logo is square and as tall as the header; a full-name copy stays local (2026-12-07)
+
+- **Timothy's direction:** "no rounded corners on it. also make a version that has my full name. timothy ali smith yusef. keep full name local. timothy ali goes on the website", then "i think the logo should be the full height of the 3 lines next to it btw", then "yeah push it".
+- **Change:** the logo tile is square, and it runs the full height of the name, title and contact lines. A designer-track copy headed "Timothy Ali Smith Yusef" (with the phone number) is built into the private résumé folder only; the hosted PDF still says Timothy Ali.
+- **Assistant's choices (proposed, awaiting his review):** "full height" measured from the top of the name's capitals to the contact line's baseline (50.5pt). The full-name copy uses the full name in the PDF's title and author too.
+- **Status:** pushed on 2026-12-07 on his "yeah push it".
